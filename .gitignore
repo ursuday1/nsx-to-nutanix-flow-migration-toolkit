@@ -1,0 +1,25 @@
+# Ignore existing/working Excel files and Office lock files, keep sanitized sample
+*.xlsx
+*.xls
+~$*
+!Migrate Flow Policies/sample_data.xlsx
+
+# Ignore generated JSON exports, backups, and reports
+*.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# macOS and editor files
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
